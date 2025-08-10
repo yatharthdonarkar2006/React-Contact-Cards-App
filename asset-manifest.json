@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-Contact-Cards-App/static/css/main.72c57885.css",
+    "main.js": "/React-Contact-Cards-App/static/js/main.16087034.js",
+    "index.html": "/React-Contact-Cards-App/index.html",
+    "main.72c57885.css.map": "/React-Contact-Cards-App/static/css/main.72c57885.css.map",
+    "main.16087034.js.map": "/React-Contact-Cards-App/static/js/main.16087034.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.72c57885.css",
+    "static/js/main.16087034.js"
+  ]
+}
